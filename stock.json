@@ -1,4 +1,22 @@
 {
+  "Productos|||38/39": {
+    "nombre": "Productos",
+    "talle": "38/39",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/"
+  },
+  "Productos|||40/41": {
+    "nombre": "Productos",
+    "talle": "40/41",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/"
+  },
+  "Productos|||42/43": {
+    "nombre": "Productos",
+    "talle": "42/43",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/"
+  },
   "Productos|||38": {
     "nombre": "Productos",
     "talle": "38",
@@ -56,24 +74,6 @@
   "Productos|||37": {
     "nombre": "Productos",
     "talle": "37",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/"
-  },
-  "Productos|||38/39": {
-    "nombre": "Productos",
-    "talle": "38/39",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/"
-  },
-  "Productos|||40/41": {
-    "nombre": "Productos",
-    "talle": "40/41",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/"
-  },
-  "Productos|||42/43": {
-    "nombre": "Productos",
-    "talle": "42/43",
     "disponible": true,
     "url": "https://mayoristathenewclassic.mitiendanube.com/productos/"
   },
@@ -710,6 +710,30 @@
   "Adidas Adi2000|||43": {
     "nombre": "Adidas Adi2000",
     "talle": "43",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-adi2000-a18sh/?entry_path=category&entry_category_id=31186476"
+  },
+  "Adidas Adi2000|||34": {
+    "nombre": "Adidas Adi2000",
+    "talle": "34",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-adi2000-a18sh/?entry_path=category&entry_category_id=31186476"
+  },
+  "Adidas Adi2000|||35": {
+    "nombre": "Adidas Adi2000",
+    "talle": "35",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-adi2000-a18sh/?entry_path=category&entry_category_id=31186476"
+  },
+  "Adidas Adi2000|||36": {
+    "nombre": "Adidas Adi2000",
+    "talle": "36",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-adi2000-a18sh/?entry_path=category&entry_category_id=31186476"
+  },
+  "Adidas Adi2000|||37": {
+    "nombre": "Adidas Adi2000",
+    "talle": "37",
     "disponible": true,
     "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-adi2000-a18sh/?entry_path=category&entry_category_id=31186476"
   },
@@ -1757,30 +1781,6 @@
     "disponible": true,
     "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-adizero-evo-sl-blanca-npw28/?entry_path=category&entry_category_id=31186476"
   },
-  "ADIDAS ADIZERO EVO SL BLANCA|||34": {
-    "nombre": "ADIDAS ADIZERO EVO SL BLANCA",
-    "talle": "34",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-adizero-evo-sl-blanca-npw28/?entry_path=category&entry_category_id=31186476"
-  },
-  "ADIDAS ADIZERO EVO SL BLANCA|||35": {
-    "nombre": "ADIDAS ADIZERO EVO SL BLANCA",
-    "talle": "35",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-adizero-evo-sl-blanca-npw28/?entry_path=category&entry_category_id=31186476"
-  },
-  "ADIDAS ADIZERO EVO SL BLANCA|||36": {
-    "nombre": "ADIDAS ADIZERO EVO SL BLANCA",
-    "talle": "36",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-adizero-evo-sl-blanca-npw28/?entry_path=category&entry_category_id=31186476"
-  },
-  "ADIDAS ADIZERO EVO SL BLANCA|||37": {
-    "nombre": "ADIDAS ADIZERO EVO SL BLANCA",
-    "talle": "37",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-adizero-evo-sl-blanca-npw28/?entry_path=category&entry_category_id=31186476"
-  },
   "ADIDAS ADIZERO EVO SL NEGRA/BCA|||38": {
     "nombre": "ADIDAS ADIZERO EVO SL NEGRA/BCA",
     "talle": "38",
@@ -2025,37 +2025,37 @@
     "nombre": "Adidas Boston 13 Total Black",
     "talle": "38",
     "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/"
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/?entry_path=category&entry_category_id=31186476"
   },
   "Adidas Boston 13 Total Black|||39": {
     "nombre": "Adidas Boston 13 Total Black",
     "talle": "39",
     "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/"
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/?entry_path=category&entry_category_id=31186476"
   },
   "Adidas Boston 13 Total Black|||40": {
     "nombre": "Adidas Boston 13 Total Black",
     "talle": "40",
     "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/"
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/?entry_path=category&entry_category_id=31186476"
   },
   "Adidas Boston 13 Total Black|||41": {
     "nombre": "Adidas Boston 13 Total Black",
     "talle": "41",
     "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/"
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/?entry_path=category&entry_category_id=31186476"
   },
   "Adidas Boston 13 Total Black|||42": {
     "nombre": "Adidas Boston 13 Total Black",
     "talle": "42",
     "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/"
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/?entry_path=category&entry_category_id=31186476"
   },
   "Adidas Boston 13 Total Black|||43": {
     "nombre": "Adidas Boston 13 Total Black",
     "talle": "43",
     "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/"
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/adidas-boston-13-total-black-1k6x3/?entry_path=category&entry_category_id=31186476"
   },
   "ADIDAS CAMPUS CAFÉ|||38": {
     "nombre": "ADIDAS CAMPUS CAFÉ",
@@ -5603,30 +5603,6 @@
     "disponible": true,
     "url": "https://mayoristathenewclassic.mitiendanube.com/productos/air-force-blancas-hqmp8/?entry_path=category&entry_category_id=31186476"
   },
-  "Air Force Blancas|||34": {
-    "nombre": "Air Force Blancas",
-    "talle": "34",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/air-force-blancas-hqmp8/?entry_path=category&entry_category_id=31186476"
-  },
-  "Air Force Blancas|||35": {
-    "nombre": "Air Force Blancas",
-    "talle": "35",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/air-force-blancas-hqmp8/?entry_path=category&entry_category_id=31186476"
-  },
-  "Air Force Blancas|||36": {
-    "nombre": "Air Force Blancas",
-    "talle": "36",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/air-force-blancas-hqmp8/?entry_path=category&entry_category_id=31186476"
-  },
-  "Air Force Blancas|||37": {
-    "nombre": "Air Force Blancas",
-    "talle": "37",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/air-force-blancas-hqmp8/?entry_path=category&entry_category_id=31186476"
-  },
   "AIR FORCE OFF COBRA|||34": {
     "nombre": "AIR FORCE OFF COBRA",
     "talle": "34",
@@ -5876,6 +5852,30 @@
   "Botitas Adidas Superstar negras|||43": {
     "nombre": "Botitas Adidas Superstar negras",
     "talle": "43",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/botitas-adidas-superstar-negras-obdjc/"
+  },
+  "Botitas Adidas Superstar negras|||34": {
+    "nombre": "Botitas Adidas Superstar negras",
+    "talle": "34",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/botitas-adidas-superstar-negras-obdjc/"
+  },
+  "Botitas Adidas Superstar negras|||35": {
+    "nombre": "Botitas Adidas Superstar negras",
+    "talle": "35",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/botitas-adidas-superstar-negras-obdjc/"
+  },
+  "Botitas Adidas Superstar negras|||36": {
+    "nombre": "Botitas Adidas Superstar negras",
+    "talle": "36",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/botitas-adidas-superstar-negras-obdjc/"
+  },
+  "Botitas Adidas Superstar negras|||37": {
+    "nombre": "Botitas Adidas Superstar negras",
+    "talle": "37",
     "disponible": true,
     "url": "https://mayoristathenewclassic.mitiendanube.com/productos/botitas-adidas-superstar-negras-obdjc/"
   },
@@ -7370,30 +7370,6 @@
   "Louis Vuitton Skate Negra/Blanca|||43": {
     "nombre": "Louis Vuitton Skate Negra/Blanca",
     "talle": "43",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/louis-vuitton-skate-negra-blanca/?entry_path=category&entry_category_id=31186476"
-  },
-  "Louis Vuitton Skate Negra/Blanca|||34": {
-    "nombre": "Louis Vuitton Skate Negra/Blanca",
-    "talle": "34",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/louis-vuitton-skate-negra-blanca/?entry_path=category&entry_category_id=31186476"
-  },
-  "Louis Vuitton Skate Negra/Blanca|||35": {
-    "nombre": "Louis Vuitton Skate Negra/Blanca",
-    "talle": "35",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/louis-vuitton-skate-negra-blanca/?entry_path=category&entry_category_id=31186476"
-  },
-  "Louis Vuitton Skate Negra/Blanca|||36": {
-    "nombre": "Louis Vuitton Skate Negra/Blanca",
-    "talle": "36",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/louis-vuitton-skate-negra-blanca/?entry_path=category&entry_category_id=31186476"
-  },
-  "Louis Vuitton Skate Negra/Blanca|||37": {
-    "nombre": "Louis Vuitton Skate Negra/Blanca",
-    "talle": "37",
     "disponible": true,
     "url": "https://mayoristathenewclassic.mitiendanube.com/productos/louis-vuitton-skate-negra-blanca/?entry_path=category&entry_category_id=31186476"
   },
@@ -10061,6 +10037,30 @@
     "disponible": true,
     "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-low-pro-grey-cuero-legitimo/?entry_path=category&entry_category_id=31186476"
   },
+  "NIKE SB DUNK LOW PRO GREY (Cuero Legítimo)|||34": {
+    "nombre": "NIKE SB DUNK LOW PRO GREY (Cuero Legítimo)",
+    "talle": "34",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-low-pro-grey-cuero-legitimo/?entry_path=category&entry_category_id=31186476"
+  },
+  "NIKE SB DUNK LOW PRO GREY (Cuero Legítimo)|||35": {
+    "nombre": "NIKE SB DUNK LOW PRO GREY (Cuero Legítimo)",
+    "talle": "35",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-low-pro-grey-cuero-legitimo/?entry_path=category&entry_category_id=31186476"
+  },
+  "NIKE SB DUNK LOW PRO GREY (Cuero Legítimo)|||36": {
+    "nombre": "NIKE SB DUNK LOW PRO GREY (Cuero Legítimo)",
+    "talle": "36",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-low-pro-grey-cuero-legitimo/?entry_path=category&entry_category_id=31186476"
+  },
+  "NIKE SB DUNK LOW PRO GREY (Cuero Legítimo)|||37": {
+    "nombre": "NIKE SB DUNK LOW PRO GREY (Cuero Legítimo)",
+    "talle": "37",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-low-pro-grey-cuero-legitimo/?entry_path=category&entry_category_id=31186476"
+  },
   "Nike SB Dunk Low Pro Grey|||38": {
     "nombre": "Nike SB Dunk Low Pro Grey",
     "talle": "38",
@@ -10094,6 +10094,30 @@
   "Nike SB Dunk Low Pro Grey|||43": {
     "nombre": "Nike SB Dunk Low Pro Grey",
     "talle": "43",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-low-pro-grey/?entry_path=category&entry_category_id=31186476"
+  },
+  "Nike SB Dunk Low Pro Grey|||34": {
+    "nombre": "Nike SB Dunk Low Pro Grey",
+    "talle": "34",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-low-pro-grey/?entry_path=category&entry_category_id=31186476"
+  },
+  "Nike SB Dunk Low Pro Grey|||35": {
+    "nombre": "Nike SB Dunk Low Pro Grey",
+    "talle": "35",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-low-pro-grey/?entry_path=category&entry_category_id=31186476"
+  },
+  "Nike SB Dunk Low Pro Grey|||36": {
+    "nombre": "Nike SB Dunk Low Pro Grey",
+    "talle": "36",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-low-pro-grey/?entry_path=category&entry_category_id=31186476"
+  },
+  "Nike SB Dunk Low Pro Grey|||37": {
+    "nombre": "Nike SB Dunk Low Pro Grey",
+    "talle": "37",
     "disponible": true,
     "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-low-pro-grey/?entry_path=category&entry_category_id=31186476"
   },
@@ -10634,30 +10658,6 @@
   "Nike SB Dunk total Black|||43": {
     "nombre": "Nike SB Dunk total Black",
     "talle": "43",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-total-black-1py0e/"
-  },
-  "Nike SB Dunk total Black|||34": {
-    "nombre": "Nike SB Dunk total Black",
-    "talle": "34",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-total-black-1py0e/"
-  },
-  "Nike SB Dunk total Black|||35": {
-    "nombre": "Nike SB Dunk total Black",
-    "talle": "35",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-total-black-1py0e/"
-  },
-  "Nike SB Dunk total Black|||36": {
-    "nombre": "Nike SB Dunk total Black",
-    "talle": "36",
-    "disponible": true,
-    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-total-black-1py0e/"
-  },
-  "Nike SB Dunk total Black|||37": {
-    "nombre": "Nike SB Dunk total Black",
-    "talle": "37",
     "disponible": true,
     "url": "https://mayoristathenewclassic.mitiendanube.com/productos/nike-sb-dunk-total-black-1py0e/"
   },
@@ -12983,6 +12983,30 @@
     "disponible": true,
     "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-hylane-blanca-gris/?entry_path=category&entry_category_id=31186476"
   },
+  "VANS HYLANE BLANCA GRIS|||34": {
+    "nombre": "VANS HYLANE BLANCA GRIS",
+    "talle": "34",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-hylane-blanca-gris/?entry_path=category&entry_category_id=31186476"
+  },
+  "VANS HYLANE BLANCA GRIS|||35": {
+    "nombre": "VANS HYLANE BLANCA GRIS",
+    "talle": "35",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-hylane-blanca-gris/?entry_path=category&entry_category_id=31186476"
+  },
+  "VANS HYLANE BLANCA GRIS|||36": {
+    "nombre": "VANS HYLANE BLANCA GRIS",
+    "talle": "36",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-hylane-blanca-gris/?entry_path=category&entry_category_id=31186476"
+  },
+  "VANS HYLANE BLANCA GRIS|||37": {
+    "nombre": "VANS HYLANE BLANCA GRIS",
+    "talle": "37",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-hylane-blanca-gris/?entry_path=category&entry_category_id=31186476"
+  },
   "VANS HYLANE BLANCAS|||38": {
     "nombre": "VANS HYLANE BLANCAS",
     "talle": "38",
@@ -13774,6 +13798,66 @@
     "talle": "43",
     "disponible": true,
     "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-knu-full-black/?entry_path=category&entry_category_id=31186476"
+  },
+  "Vans KNU greige|||38": {
+    "nombre": "Vans KNU greige",
+    "talle": "38",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-knu-greige-zvrl6/"
+  },
+  "Vans KNU greige|||39": {
+    "nombre": "Vans KNU greige",
+    "talle": "39",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-knu-greige-zvrl6/"
+  },
+  "Vans KNU greige|||40": {
+    "nombre": "Vans KNU greige",
+    "talle": "40",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-knu-greige-zvrl6/"
+  },
+  "Vans KNU greige|||41": {
+    "nombre": "Vans KNU greige",
+    "talle": "41",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-knu-greige-zvrl6/"
+  },
+  "Vans KNU greige|||42": {
+    "nombre": "Vans KNU greige",
+    "talle": "42",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-knu-greige-zvrl6/"
+  },
+  "Vans KNU greige|||43": {
+    "nombre": "Vans KNU greige",
+    "talle": "43",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-knu-greige-zvrl6/"
+  },
+  "Vans KNU greige|||34": {
+    "nombre": "Vans KNU greige",
+    "talle": "34",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-knu-greige-zvrl6/"
+  },
+  "Vans KNU greige|||35": {
+    "nombre": "Vans KNU greige",
+    "talle": "35",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-knu-greige-zvrl6/"
+  },
+  "Vans KNU greige|||36": {
+    "nombre": "Vans KNU greige",
+    "talle": "36",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-knu-greige-zvrl6/"
+  },
+  "Vans KNU greige|||37": {
+    "nombre": "Vans KNU greige",
+    "talle": "37",
+    "disponible": true,
+    "url": "https://mayoristathenewclassic.mitiendanube.com/productos/vans-knu-greige-zvrl6/"
   },
   "VANS KNU INFANTIL AZUL|||30": {
     "nombre": "VANS KNU INFANTIL AZUL",
